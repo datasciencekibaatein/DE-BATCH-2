@@ -1,0 +1,12 @@
+1. Variables & Datatypes
+2. Operators
+3. Conditional Statement
+4. In-built datastructure (list, tuple, set & dictionary)
+5. loops
+6. user defined functions
+7. string functions
+8. map(), filter() and reduce() functions
+9. Exception Handling
+10. OOPs (object & class, Encapsulation, Inheritance, polymorphism and abstraction)
+
+
